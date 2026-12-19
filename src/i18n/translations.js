@@ -324,7 +324,7 @@ const id = {
   "Afdaludl Zikri graduation portrait": "Foto wisuda Afdaludl Zikri",
   "Completed an applied bachelor's degree focused on software development, information systems, and practical technology implementation. Gained hands-on experience in building web and mobile applications, designing database-driven systems, and developing software solutions through academic projects.":
     "Menyelesaikan pendidikan sarjana terapan yang berfokus pada pengembangan software, sistem informasi, dan penerapan teknologi. Memperoleh pengalaman langsung membangun aplikasi web dan mobile, merancang sistem berbasis basis data, serta mengembangkan solusi software melalui proyek akademik.",
-  "Graduated with a cumulative GPA of 3.66/4.00 in Applied Informatics Engineering.":
+  "Graduated with a cumulative GPA of 3.66/4.00 in Informatics Engineering.":
     "Lulus dari program Teknik Informatika dengan IPK kumulatif 3,66/4,00.",
   "Developed an integrated web and Android Digital Examination System as a final project, combining Laravel, React, PHP Native REST API, and Kotlin.":
     "Mengembangkan Sistem Ujian Digital terintegrasi berbasis web dan Android sebagai proyek akhir dengan Laravel, React, REST API PHP Native, dan Kotlin.",

@@ -19,7 +19,7 @@ export const education = {
   summary:
     "Completed an applied bachelor's degree focused on software development, information systems, and practical technology implementation. Gained hands-on experience in building web and mobile applications, designing database-driven systems, and developing software solutions through academic projects.",
   highlights: [
-    "Graduated with a cumulative GPA of 3.66/4.00 in Applied Informatics Engineering.",
+    "Graduated with a cumulative GPA of 3.66/4.00 in Informatics Engineering.",
     "Developed an integrated web and Android Digital Examination System as a final project, combining Laravel, React, PHP Native REST API, and Kotlin.",
     "Served in the ITSA Student Association (2022–2026), including as Head of the Documentation Division, leading a five-member team and coordinating documentation and visual media activities.",
   ],

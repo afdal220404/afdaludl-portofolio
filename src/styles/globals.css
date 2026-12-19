@@ -1728,6 +1728,147 @@ main,
   scrollbar-color: var(--accent) var(--bg);
 }
 
+.device-notice-dialog {
+  position: fixed;
+  inset: 0;
+  width: min(440px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  overflow: auto;
+  padding: 34px;
+  border: 1px solid var(--line-bright);
+  border-radius: 26px;
+  color: var(--text);
+  background:
+    radial-gradient(ellipse at 0% 0%, var(--accent-soft), transparent 58%),
+    var(--surface);
+  box-shadow: var(--glass-shadow);
+}
+
+.device-notice-dialog[open] {
+  animation: device-notice-enter 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.device-notice-dialog::backdrop {
+  background: var(--modal-overlay);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+
+.device-notice-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--text-secondary);
+  background: var(--surface-slate);
+  cursor: pointer;
+  transition: color 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+
+.device-notice-close:hover {
+  transform: rotate(90deg);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.device-notice-icon {
+  display: grid;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 24px;
+  place-items: center;
+  border: 1px solid var(--accent-border);
+  border-radius: 18px;
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.device-notice-eyebrow {
+  color: var(--accent);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+}
+
+.device-notice-dialog h2 {
+  max-width: 340px;
+  margin: 14px 0 10px;
+  color: var(--text);
+  font-size: clamp(26px, 7vw, 34px);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.08;
+}
+
+.device-notice-dialog p {
+  max-width: 350px;
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.device-notice-action {
+  display: flex;
+  width: 100%;
+  min-height: 48px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 28px;
+  padding: 0 18px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  color: var(--on-accent);
+  background: var(--accent);
+  font: 600 14px "Space Grotesk", sans-serif;
+  cursor: pointer;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.device-notice-action:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px color-mix(in srgb, var(--accent) 25%, transparent);
+}
+
+.device-notice-dialog :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@keyframes device-notice-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 480px) {
+  .device-notice-dialog {
+    padding: 28px 24px 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .device-notice-dialog[open] {
+    animation: none;
+  }
+
+  .device-notice-close,
+  .device-notice-action {
+    transition: none;
+  }
+}
+
 .project-modal::-webkit-scrollbar {
   width: 7px;
 }

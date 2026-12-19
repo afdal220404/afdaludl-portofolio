@@ -159,7 +159,7 @@ export default function About() {
           {profile.about.stats.map((stat, idx) => {
             const isPrimary =
               idx === 0 ||
-              stat.label === "D4 INFORMATICS GPA" ||
+              stat.label === "INFORMATICS ENGINEERING GPA" ||
               (stat.value === "3.66" && stat.accent === "/4");
 
             return (

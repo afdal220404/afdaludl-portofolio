@@ -640,7 +640,7 @@ Perform an explicit audit of these items:
 
 ### Important factual constraints
 
-The portfolio owner is an Applied Informatics Engineering graduate
+The portfolio owner is an Informatics Engineering graduate
 targeting Software Engineer / Full-Stack Developer roles. Preserve the
 existing factual profile and project content. Do not invent:
 
