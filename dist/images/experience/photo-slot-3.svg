@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#1d2217"/>
+      <stop offset="1" stop-color="#0d0e13"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg3)"/>
+  <rect x="255" y="135" width="290" height="190" rx="6" fill="#131518" stroke="#c6f56a" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="290" y="245" width="38" height="48" fill="#c6f56a" opacity="0.3"/>
+  <rect x="342" y="212" width="38" height="81" fill="#c6f56a" opacity="0.48"/>
+  <rect x="394" y="182" width="38" height="111" fill="#c6f56a" opacity="0.65"/>
+  <rect x="446" y="164" width="38" height="129" fill="#c6f56a" opacity="0.4"/>
+  <text x="400" y="382" text-anchor="middle" fill="#c6f56a" font-family="monospace" font-size="20" letter-spacing="4">EXPERIENCE PHOTO 03</text>
+  <text x="400" y="414" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="13" letter-spacing="2">ADD AS MANY PHOTOS AS NEEDED</text>
+</svg>

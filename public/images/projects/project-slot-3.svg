@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="pbg3" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#1d2217"/>
+      <stop offset="1" stop-color="#0b0c10"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#pbg3)"/>
+  <rect x="210" y="110" width="230" height="220" rx="6" fill="#121418" stroke="#c6f56a" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="462" y="110" width="128" height="220" rx="14" fill="#121418" stroke="#c6f56a" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="234" y="140" width="182" height="18" rx="2" fill="#c6f56a" opacity="0.42"/>
+  <rect x="234" y="176" width="182" height="122" rx="3" fill="#c6f56a" opacity="0.16"/>
+  <rect x="484" y="142" width="84" height="14" rx="2" fill="#c6f56a" opacity="0.55"/>
+  <rect x="484" y="172" width="84" height="118" rx="3" fill="#c6f56a" opacity="0.2"/>
+  <text x="400" y="384" text-anchor="middle" fill="#c6f56a" font-family="monospace" font-size="19" letter-spacing="4">PROJECT SCREENSHOT 03</text>
+  <text x="400" y="414" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="12" letter-spacing="2">SYSTEM WORKFLOW &amp; OUTPUT</text>
+</svg>

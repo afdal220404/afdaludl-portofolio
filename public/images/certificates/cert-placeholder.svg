@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540">
+  <defs>
+    <linearGradient id="cbg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d2416"/>
+      <stop offset="1" stop-color="#0b0c10"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#cbg1)"/>
+  <rect x="44" y="44" width="712" height="452" rx="6" fill="#121419" stroke="#c6f56a" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="60" y="60" width="680" height="420" rx="4" fill="none" stroke="#c6f56a" stroke-opacity="0.16" stroke-dasharray="6 6"/>
+  <circle cx="400" cy="175" r="42" fill="#c6f56a" opacity="0.16" stroke="#c6f56a" stroke-opacity="0.55" stroke-width="1.5"/>
+  <path d="M384 175l11 11 22-24" fill="none" stroke="#c6f56a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="240" y="246" width="320" height="14" rx="2" fill="#c6f56a" opacity="0.55"/>
+  <rect x="285" y="278" width="230" height="10" rx="2" fill="#3f3f46"/>
+  <rect x="190" y="346" width="160" height="1" fill="#3f3f46"/>
+  <rect x="450" y="346" width="160" height="1" fill="#3f3f46"/>
+  <text x="400" y="405" text-anchor="middle" fill="#c6f56a" font-family="monospace" font-size="18" letter-spacing="4">CERTIFICATE PROOF</text>
+  <text x="400" y="435" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="12" letter-spacing="2">REPLACE IN public/images/certificates/</text>
+</svg>

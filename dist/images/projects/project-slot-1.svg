@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="pbg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e2517"/>
+      <stop offset="1" stop-color="#0b0c10"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#pbg1)"/>
+  <g stroke="#c6f56a" stroke-opacity="0.14" stroke-width="1">
+    <line x1="0" y1="125" x2="800" y2="125"/>
+    <line x1="0" y1="250" x2="800" y2="250"/>
+    <line x1="0" y1="375" x2="800" y2="375"/>
+    <line x1="200" y1="0" x2="200" y2="500"/>
+    <line x1="400" y1="0" x2="400" y2="500"/>
+    <line x1="600" y1="0" x2="600" y2="500"/>
+  </g>
+  <rect x="210" y="110" width="380" height="220" rx="6" fill="#121418" stroke="#c6f56a" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="236" y="140" width="140" height="14" rx="2" fill="#c6f56a" opacity="0.65"/>
+  <rect x="236" y="172" width="328" height="10" rx="2" fill="#3f3f46"/>
+  <rect x="236" y="194" width="260" height="10" rx="2" fill="#3f3f46"/>
+  <rect x="236" y="228" width="155" height="72" rx="3" fill="#c6f56a" opacity="0.18"/>
+  <rect x="409" y="228" width="155" height="72" rx="3" fill="#c6f56a" opacity="0.32"/>
+  <text x="400" y="384" text-anchor="middle" fill="#c6f56a" font-family="monospace" font-size="19" letter-spacing="4">PROJECT SCREENSHOT 01</text>
+  <text x="400" y="414" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="12" letter-spacing="2">REPLACE IN public/images/projects/</text>
+</svg>

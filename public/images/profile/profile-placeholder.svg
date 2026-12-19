@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#333d25"/>
+      <stop offset="1" stop-color="#111216"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#g)"/>
+  <circle cx="300" cy="270" r="112" fill="#68734e" opacity=".55"/>
+  <path d="M95 800c20-190 98-290 205-290s185 100 205 290" fill="#68734e" opacity=".55"/>
+  <text x="300" y="690" text-anchor="middle" fill="#c6f56a" font-family="Arial,sans-serif" font-size="22" letter-spacing="5">YOUR PORTRAIT</text>
+  <text x="300" y="730" text-anchor="middle" fill="#d5d5d5" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">REPLACE THIS IMAGE</text>
+</svg>

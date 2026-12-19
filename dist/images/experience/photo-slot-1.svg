@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e2416"/>
+      <stop offset="1" stop-color="#0d0e12"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg1)"/>
+  <g stroke="#c6f56a" stroke-opacity="0.14" stroke-width="1">
+    <line x1="0" y1="130" x2="800" y2="130"/>
+    <line x1="0" y1="260" x2="800" y2="260"/>
+    <line x1="0" y1="390" x2="800" y2="390"/>
+    <line x1="200" y1="0" x2="200" y2="520"/>
+    <line x1="400" y1="0" x2="400" y2="520"/>
+    <line x1="600" y1="0" x2="600" y2="520"/>
+  </g>
+  <rect x="255" y="135" width="290" height="190" rx="6" fill="#131518" stroke="#c6f56a" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="330" cy="205" r="24" fill="#c6f56a" opacity="0.55"/>
+  <path d="M275 305l75-68 58 50 42-36 75 54H275z" fill="#c6f56a" opacity="0.32"/>
+  <text x="400" y="382" text-anchor="middle" fill="#c6f56a" font-family="monospace" font-size="20" letter-spacing="4">EXPERIENCE PHOTO 01</text>
+  <text x="400" y="414" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="13" letter-spacing="2">REPLACE IN public/images/experience/</text>
+</svg>

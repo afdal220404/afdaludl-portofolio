@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="pbg2" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#19211b"/>
+      <stop offset="1" stop-color="#0a0b0f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#pbg2)"/>
+  <circle cx="400" cy="220" r="155" fill="none" stroke="#c6f56a" stroke-opacity="0.18" stroke-dasharray="7 7"/>
+  <rect x="210" y="110" width="380" height="220" rx="6" fill="#121418" stroke="#c6f56a" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="242" y="242" width="44" height="56" fill="#c6f56a" opacity="0.28"/>
+  <rect x="304" y="208" width="44" height="90" fill="#c6f56a" opacity="0.46"/>
+  <rect x="366" y="168" width="44" height="130" fill="#c6f56a" opacity="0.7"/>
+  <rect x="428" y="192" width="44" height="106" fill="#c6f56a" opacity="0.48"/>
+  <rect x="490" y="150" width="44" height="148" fill="#c6f56a" opacity="0.6"/>
+  <text x="400" y="384" text-anchor="middle" fill="#c6f56a" font-family="monospace" font-size="19" letter-spacing="4">PROJECT SCREENSHOT 02</text>
+  <text x="400" y="414" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="12" letter-spacing="2">INTERFACE &amp; ANALYTICS VIEW</text>
+</svg>
